@@ -9,19 +9,19 @@
 <h1 align="center">Hi, I'm FASYA 👋</h1>
 
 <h3 align="center">
-  Software Development Student | Web Developer
+  Software Development | Web Developer
 </h3>
 
 ---
 
 ## About Me
 
-Hello! I'm a Software Development student
+Hello! I'm a Software Development 
 interested in Web Development and Software Engineering.
 
 - 🎓 Currently studying Software Development
 - 💻 Learning Laravel and PHP
-- 🗄️ Interested in Database Management
+- 🗄️ Interested in Database Management | Web Development | Software Development
 - 🚀 Building web applications and CRUD projects
 - 🌱 Always learning new technologies
 
@@ -52,7 +52,7 @@ interested in Web Development and Software Engineering.
 - **SIDAK** – Population Data Management System
 - **Hotel CRUD** – Hotel Management Application
 - **PBW2** – Laravel Web Development Project
-
+- **Toko Aries** – Ecommerce Project 
 ---
 
 ## Connect With Me
