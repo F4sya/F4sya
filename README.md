@@ -4,7 +4,7 @@
 <p align="center">
   <img
     src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDBuNWR1amI0aXhlbWJ2ZGQ2MWprYzFlNnhwdnFnYm9kdDJzN3E2eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KxbHmvL3MGcctzlfdX/giphy.gif"
-    width="700"
+    width="1000"
     alt="Coding GIF"
   />
 </p>
