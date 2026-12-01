@@ -24,6 +24,7 @@ interested in Web Development and Software Engineering.
 - 🗄️ Interested in Database Management | Web Development | Software Development
 - 🚀 Building web applications and CRUD projects
 - 🌱 Always learning new technologies
+- ✨ Clean code enthusiast
 
 ## Tech Stack
 
